@@ -2,7 +2,7 @@
   "slug": "txv1-size-lab",
   "name": "TXv1 Size Lab",
   "kind": "tooling",
-  "description": "Measure payload headroom against 1,232-byte legacy and 4,096-byte v1 ceilings.",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope and measures that JSON against Solana's 1,232-byte legacy and 4,096-byte v1 limits. It measures the JSON text, not a real transaction.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

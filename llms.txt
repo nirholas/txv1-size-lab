@@ -1,17 +1,15 @@
 # txv1-size-lab
 
-> Measure payload headroom against 1,232-byte legacy and 4,096-byte v1 ceilings.
+> Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope and measures that JSON against Solana's 1,232-byte legacy and 4,096-byte v1 limits. It measures the JSON text, not a real transaction.
 
 txv1-size-lab is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/txv1-size-lab/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/txv1-size-lab/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/txv1-size-lab/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ txv1-size-lab is an open-source repository by nirholas, part of the three.ws eco
 - [Source](https://github.com/nirholas/txv1-size-lab)
 - [Issues](https://github.com/nirholas/txv1-size-lab/issues)
 - [Discussions](https://github.com/nirholas/txv1-size-lab/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/txv1-size-lab/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

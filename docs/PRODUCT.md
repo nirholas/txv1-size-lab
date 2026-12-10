@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Measure payload headroom against 1,232-byte legacy and 4,096-byte v1 ceilings.
+Wrap transaction resource numbers in a hashed JSON envelope with a fixed Solana transaction v1 `transactionConfig` block and measure that JSON against the 1,232-byte legacy and 4,096-byte v1 limits. It measures the JSON text, not a real transaction or your payload.
 
 ## User flow
 

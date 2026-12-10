@@ -1,6 +1,26 @@
 {
   "name": "txv1-size-lab",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope and measures that JSON against Solana's 1,232-byte legacy and 4,096-byte v1 limits. It measures the JSON text, not a real transaction.",
+  "keywords": [
+    "solana",
+    "solana-transactions",
+    "transaction-v1",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/txv1-size-lab/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/txv1-size-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/txv1-size-lab/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
